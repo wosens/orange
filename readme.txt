@@ -1,4 +1,5 @@
 ﻿版本：v0.6.17
+[2026-12-06] 更新 GitHub 介绍页面：README.md/README_cn.md 全面改写适配 wosens/orange 仓库（图标/badge/下载/license 链接改指本仓库、图标改用本地 app-icon.png、移除仓库中不存在的架构图 doc/img.png 引用），功能清单拆分「上游核心特性」与「本仓库增强特性」（多选框选/打开位置/复制路径/表头排序/自动聚焦/帮助与关于/标题栏版本号），标注 fork 来源 naaive/orange；文档改动不涉及代码与编译产物，版本号不变 - README.md, README_cn.md
 [2026-12-02] 设置页新增「帮助」按钮弹出搜索帮助对话框（多关键词/符号分隔/大小写/中文繁简与分词/拼音/通配符 * ? 真实行为，中英双语带示例；内容依 tantivy 0.17 实测校准：词尾 * ? 被忽略、开头 * 与单 * 匹配全部、引号短语不可用）；重嵌产物，版本号 v0.6.17 - src/index.js, src/Tab.js, src/index.css, src-tauri/tauri.conf.json
 [2026-12-01] 标题栏加上版本号：主窗口标题显示「Orange v版本号」（ui.rs setup 显示窗口前 set_title，产品名/版本取自 tauri.conf.json 的 package，与设置页/关于对话框同源自动跟随）；版本号 v0.6.16 - src-tauri/src/ui.rs, src-tauri/tauri.conf.json
 [2026-11-30] 摘除复制路径定位用的前端诊断探针：删除 ui.rs fe_log 命令与 utils.js logFe 直写通道（定位使命完成），Items.js 复制 onClick 的探针日志改回仅 console.error，Rust 侧 copy_paths 成败日志保留；重嵌干净版产物，版本号 v0.6.15 - src/Items.js, src/utils.js, src-tauri/src/ui.rs, src-tauri/tauri.conf.json
